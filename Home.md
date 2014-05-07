@@ -1,1 +1,3 @@
 Welcome to the LogNut wiki!
+
+The motivation for LogNut was initially simply out of dissatisfaction with currently-available logging kits. On WPF, Log4Net was frustrating and presented serious problems for many development/debugging scenarios, such as debugging C# code during design-time execution (as opposed to runtime). For websites and mobile-apps, there was an immediate need to display logging output, in realtime, on smart-devices such as an Android phone to indicate how a website backend or service was fairing. Simplicity, an obvious and well-documented API, and the ability to adapt to a variety of workplace needs were additional factors.
